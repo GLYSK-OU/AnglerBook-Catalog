@@ -8,11 +8,11 @@
   "structure": "kind -> brand -> model -> variant(specs)",
   "counts": {
     "kinds": 14,
-    "brands": 75,
-    "models": 442,
-    "variants": 2098,
+    "brands": 77,
+    "models": 486,
+    "variants": 2312,
     "byKind": {
-      "rod": 776,
+      "rod": 990,
       "reel": 223,
       "line": 439,
       "backing": 10,
@@ -39,6 +39,1452 @@
         "action"
       ],
       "brands": [
+        {
+          "brand": "Echo",
+          "models": [
+            {
+              "model": "Prime",
+              "waterType": "saltwater",
+              "note": "8'10\" saltwater rods, 8 to 12 wt. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-prime-pr4-8810",
+                  "code": "PR4-8810",
+                  "label": "PR4-8810",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "8'10\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-prime-pr4-9810",
+                  "code": "PR4-9810",
+                  "label": "PR4-9810",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "8'10\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-prime-pr4-10810",
+                  "code": "PR4-10810",
+                  "label": "PR4-10810",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "8'10\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-prime-pr4-11810",
+                  "code": "PR4-11810",
+                  "label": "PR4-11810",
+                  "specs": {
+                    "lineWeight": 11,
+                    "length": "8'10\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-prime-pr4-12810",
+                  "code": "PR4-12810",
+                  "label": "PR4-12810",
+                  "specs": {
+                    "lineWeight": 12,
+                    "length": "8'10\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Overcast",
+              "note": "9'3\" rods, 6 to 10 wt. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-overcast-ovrcst693",
+                  "code": "OVRCST693",
+                  "label": "OVRCST693",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'3\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-overcast-ovrcst793",
+                  "code": "OVRCST793",
+                  "label": "OVRCST793",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'3\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-overcast-ovrcst893",
+                  "code": "OVRCST893",
+                  "label": "OVRCST893",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'3\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-overcast-ovrcst993",
+                  "code": "OVRCST993",
+                  "label": "OVRCST993",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "9'3\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-overcast-ovrcst1093",
+                  "code": "OVRCST1093",
+                  "label": "OVRCST1093",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "9'3\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Boost Blue",
+              "waterType": "saltwater",
+              "note": "Saltwater version of the Boost, 6 to 12 wt. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-boost-blue-bstblue-690s",
+                  "code": "BSTBlue-690S",
+                  "label": "BSTBlue-690S",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-boost-blue-bstblue-790s",
+                  "code": "BSTBlue-790S",
+                  "label": "BSTBlue-790S",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-boost-blue-bstblue-890s",
+                  "code": "BSTBlue-890S",
+                  "label": "BSTBlue-890S",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-boost-blue-bstblue-990s",
+                  "code": "BSTBlue-990S",
+                  "label": "BSTBlue-990S",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-boost-blue-bstblue-1090s",
+                  "code": "BSTBlue-1090S",
+                  "label": "BSTBlue-1090S",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-boost-blue-bstblue-1190s",
+                  "code": "BSTBlue-1190S",
+                  "label": "BSTBlue-1190S",
+                  "specs": {
+                    "lineWeight": 11,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-boost-blue-bstblue-1290s",
+                  "code": "BSTBlue-1290S",
+                  "label": "BSTBlue-1290S",
+                  "specs": {
+                    "lineWeight": 12,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Trip",
+              "series": "travel",
+              "note": "Eight-piece travel rods. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-trip-trip-590",
+                  "code": "TRIP-590",
+                  "label": "TRIP-590",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 8
+                  }
+                },
+                {
+                  "id": "rod-echo-trip-trip-690",
+                  "code": "TRIP-690",
+                  "label": "TRIP-690",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 8
+                  }
+                },
+                {
+                  "id": "rod-echo-trip-trip-890",
+                  "code": "TRIP-890",
+                  "label": "TRIP-890",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 8
+                  }
+                }
+              ]
+            },
+            {
+              "model": "84B",
+              "note": "8'4\" rods, 6 to 10 wt. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-84b-84b-684",
+                  "code": "84B-684",
+                  "label": "84B-684",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "8'4\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-84b-84b-784",
+                  "code": "84B-784",
+                  "label": "84B-784",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "8'4\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-84b-84b-884",
+                  "code": "84B-884",
+                  "label": "84B-884",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "8'4\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-84b-84b-984",
+                  "code": "84B-984",
+                  "label": "84B-984",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "8'4\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-84b-84b-1084",
+                  "code": "84B-1084",
+                  "label": "84B-1084",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "8'4\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Musky",
+              "waterType": "freshwater",
+              "note": "11 wt musky rods in two lengths. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-musky-musky-1188",
+                  "code": "MUSKY-1188",
+                  "label": "MUSKY-1188",
+                  "specs": {
+                    "lineWeight": 11,
+                    "length": "8'8\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-musky-musky-1194",
+                  "code": "MUSKY-1194",
+                  "label": "MUSKY-1194",
+                  "specs": {
+                    "lineWeight": 11,
+                    "length": "9'4\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Streamer X",
+              "note": "Streamer rods, 6 to 8 wt. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-streamer-x-str-690",
+                  "code": "STR-690",
+                  "label": "STR-690",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-streamer-x-str-790",
+                  "code": "STR-790",
+                  "label": "STR-790",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-streamer-x-str-890",
+                  "code": "STR-890",
+                  "label": "STR-890",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Stillwater",
+              "waterType": "freshwater",
+              "note": "10' to 10'6\" lake rods. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-stillwater-stw-5100",
+                  "code": "STW-5100",
+                  "label": "STW-5100",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-stillwater-stw-6100",
+                  "code": "STW-6100",
+                  "label": "STW-6100",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-stillwater-stw-6106",
+                  "code": "STW-6106",
+                  "label": "STW-6106",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "10'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-stillwater-stw-7100",
+                  "code": "STW-7100",
+                  "label": "STW-7100",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Indicator",
+              "waterType": "freshwater",
+              "note": "Long rods for indicator nymphing. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-indicator-ind-696",
+                  "code": "IND-696",
+                  "label": "IND-696",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-indicator-ind-6100",
+                  "code": "IND-6100",
+                  "label": "IND-6100",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-indicator-ind-7100",
+                  "code": "IND-7100",
+                  "label": "IND-7100",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Lift",
+              "series": "entry",
+              "note": "Entry rods, 3 to 8 wt (Echo's page path still calls it echobase). Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-lift-lift-376",
+                  "code": "LIFT-376",
+                  "label": "LIFT-376",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "7'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-lift-lift-480",
+                  "code": "LIFT-480",
+                  "label": "LIFT-480",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-lift-lift-590",
+                  "code": "LIFT-590",
+                  "label": "LIFT-590",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-lift-lift-690",
+                  "code": "LIFT-690",
+                  "label": "LIFT-690",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-lift-lift-790",
+                  "code": "LIFT-790",
+                  "label": "LIFT-790",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-lift-lift-890",
+                  "code": "LIFT-890",
+                  "label": "LIFT-890",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Solo X",
+              "action": "medium-fast",
+              "series": "entry",
+              "note": "Entry rods; also sold as the Solo X Kit with reel and line, same rods, so one entry. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-solo-x-solox-480",
+                  "code": "SoloX-480",
+                  "label": "SoloX-480",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-solo-x-solox-590",
+                  "code": "SoloX-590",
+                  "label": "SoloX-590",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-solo-x-solox-690",
+                  "code": "SoloX-690",
+                  "label": "SoloX-690",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-solo-x-solox-890",
+                  "code": "SoloX-890",
+                  "label": "SoloX-890",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Boost",
+              "waterType": "freshwater",
+              "note": "Freshwater Boost, 4 to 6 wt. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-boost-bstfresh-480",
+                  "code": "BSTFRESH-480",
+                  "label": "BSTFRESH-480",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-boost-bstfresh-490",
+                  "code": "BSTFRESH-490",
+                  "label": "BSTFRESH-490",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-boost-bstfresh-590",
+                  "code": "BSTFRESH-590",
+                  "label": "BSTFRESH-590",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-boost-bstfresh-690",
+                  "code": "BSTFRESH-690",
+                  "label": "BSTFRESH-690",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Trout X",
+              "waterType": "freshwater",
+              "note": "Variable Sweet Spot trout rods for casting at any distance. Echo prints the 4 wt 9' code as \"TRTX 490\"; hyphenated here to match its siblings. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-trout-x-trtx-376",
+                  "code": "TRTX-376",
+                  "label": "TRTX-376",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "7'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-trout-x-trtx-484",
+                  "code": "TRTX-484",
+                  "label": "TRTX-484",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'4\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-trout-x-trtx-490",
+                  "code": "TRTX-490",
+                  "label": "TRTX-490",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-trout-x-trtx-590",
+                  "code": "TRTX-590",
+                  "label": "TRTX-590",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-trout-x-trtx-690",
+                  "code": "TRTX-690",
+                  "label": "TRTX-690",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Lago",
+              "waterType": "freshwater",
+              "note": "10' rods, 5 to 7 wt. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-lago-lg-5100",
+                  "code": "LG-5100",
+                  "label": "LG-5100",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-lago-lg-6100",
+                  "code": "LG-6100",
+                  "label": "LG-6100",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-lago-lg-7100",
+                  "code": "LG-7100",
+                  "label": "LG-7100",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Gecko",
+              "series": "entry",
+              "note": "Kids' rods, sold alone or as a kit: Panfish 7'6\" 4 wt and Trout 7'9\" 5 wt. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-gecko-geckopan",
+                  "code": "GECKOPAN",
+                  "label": "GECKOPAN",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "7'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-gecko-geckotrt",
+                  "code": "GECKOTRT",
+                  "label": "GECKOTRT",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "7'9\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Shadow X",
+              "waterType": "freshwater",
+              "note": "Long light-line nymphing rods. Lengths decoded from Echo's codes, which follow its weight-then-length pattern; the page labels only the 10'6\". Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-shadow-x-shx-2100",
+                  "code": "SHX-2100",
+                  "label": "SHX-2100",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-shadow-x-shx-3100",
+                  "code": "SHX-3100",
+                  "label": "SHX-3100",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-shadow-x-shx-3106",
+                  "code": "SHX-3106",
+                  "label": "SHX-3106",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "10'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-shadow-x-shx-3110",
+                  "code": "SHX-3110",
+                  "label": "SHX-3110",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "11'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Shadow II",
+              "waterType": "freshwater",
+              "note": "Long light-line nymphing rods. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-shadow-ii-sh2-2100",
+                  "code": "SH2-2100",
+                  "label": "SH2-2100",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-shadow-ii-sh2-3100",
+                  "code": "SH2-3100",
+                  "label": "SH2-3100",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-shadow-ii-sh2-4106",
+                  "code": "SH2-4106",
+                  "label": "SH2-4106",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "10'6\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Bad Ass Glass Quickshot",
+              "material": "fiberglass",
+              "note": "8' fiberglass rods, 5 to 10 wt. Codes kept as printed (the 5 wt carries an extra hyphen); lengths decoded from them, the page labels only the 10 wt. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-bad-ass-glass-quickshot-bag-580-4",
+                  "code": "BAG-580-4",
+                  "label": "BAG-580-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-bad-ass-glass-quickshot-bag-6804",
+                  "code": "BAG-6804",
+                  "label": "BAG-6804",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-bad-ass-glass-quickshot-bag-7804",
+                  "code": "BAG-7804",
+                  "label": "BAG-7804",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-bad-ass-glass-quickshot-bag-8804",
+                  "code": "BAG-8804",
+                  "label": "BAG-8804",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-bad-ass-glass-quickshot-bag-9804",
+                  "code": "BAG-9804",
+                  "label": "BAG-9804",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-bad-ass-glass-quickshot-bag-10804",
+                  "code": "BAG-10804",
+                  "label": "BAG-10804",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "River Glass",
+              "material": "fiberglass",
+              "waterType": "freshwater",
+              "note": "Small-stream glass; the two 6'9\" rods are three-piece. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-river-glass-rg-269",
+                  "code": "RG-269",
+                  "label": "RG-269",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "6'9\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-echo-river-glass-rg-369",
+                  "code": "RG-369",
+                  "label": "RG-369",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "6'9\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-echo-river-glass-rg-476",
+                  "code": "RG-476",
+                  "label": "RG-476",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "7'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-river-glass-rg-480",
+                  "code": "RG-480",
+                  "label": "RG-480",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Traverse",
+              "series": "outfit",
+              "note": "Sold as the Traverse Kit (rod, reel, line); carried as the rod. Echo shows action only as a chart, so no action is set. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-traverse-trav-490",
+                  "code": "TRAV-490",
+                  "label": "TRAV-490",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-traverse-trav-590",
+                  "code": "TRAV-590",
+                  "label": "TRAV-590",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-traverse-trav-690",
+                  "code": "TRAV-690",
+                  "label": "TRAV-690",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-echo-traverse-trav-890",
+                  "code": "TRAV-890",
+                  "label": "TRAV-890",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Full Spey",
+              "action": "medium-fast",
+              "series": "spey",
+              "note": "Skagit 420-450 / 480-510 / 540-570 gr, Scandi 420 / 480 / 540 gr for 6 / 7 / 8 wt. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-full-spey-fs-6130",
+                  "code": "FS-6130",
+                  "label": "FS-6130",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "13'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-full-spey-fs-7130",
+                  "code": "FS-7130",
+                  "label": "FS-7130",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "13'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-full-spey-fs-8130",
+                  "code": "FS-8130",
+                  "label": "FS-8130",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "13'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Trout Spey",
+              "action": "medium-fast",
+              "waterType": "freshwater",
+              "series": "trout-spey",
+              "note": "Skagit 180-210 / 240-270 / 300-330 gr, Scandi 180 / 240 / 300 gr for 2 / 3 / 4 wt. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-trout-spey-ts-2110",
+                  "code": "TS-2110",
+                  "label": "TS-2110",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-trout-spey-ts-3110",
+                  "code": "TS-3110",
+                  "label": "TS-3110",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-trout-spey-ts-4110",
+                  "code": "TS-4110",
+                  "label": "TS-4110",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "TR",
+              "action": "medium-fast",
+              "series": "spey",
+              "note": "Skagit 300-330 (3 wt) to 600-630 gr (8 wt). Codes carry Echo's TR2 prefix. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-tr-tr2-3110",
+                  "code": "TR2-3110",
+                  "label": "TR2-3110",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-tr-tr2-4113",
+                  "code": "TR2-4113",
+                  "label": "TR2-4113",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "11'3\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-tr-tr2-6126",
+                  "code": "TR2-6126",
+                  "label": "TR2-6126",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "12'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-tr-tr2-7130",
+                  "code": "TR2-7130",
+                  "label": "TR2-7130",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "13'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-tr-tr2-8136",
+                  "code": "TR2-8136",
+                  "label": "TR2-8136",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "13'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Swing",
+              "action": "medium-fast",
+              "series": "spey",
+              "note": "Skagit 240-270 (3 wt) to 540-570 gr (8 wt 13'6\"). Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-swing-swing-3110",
+                  "code": "SWING-3110",
+                  "label": "SWING-3110",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-swing-swing-4110",
+                  "code": "SWING-4110",
+                  "label": "SWING-4110",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-swing-swing-6116",
+                  "code": "SWING-6116",
+                  "label": "SWING-6116",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "11'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-swing-swing-7117",
+                  "code": "SWING-7117",
+                  "label": "SWING-7117",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "11'7\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-swing-swing-8118",
+                  "code": "SWING-8118",
+                  "label": "SWING-8118",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "11'8\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-swing-swing-6126",
+                  "code": "SWING-6126",
+                  "label": "SWING-6126",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "12'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-swing-swing-7130",
+                  "code": "SWING-7130",
+                  "label": "SWING-7130",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "13'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-swing-swing-8136",
+                  "code": "SWING-8136",
+                  "label": "SWING-8136",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "13'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Boost Beach",
+              "action": "fast",
+              "waterType": "saltwater",
+              "series": "specialty",
+              "note": "Two-handed beach rods; no grain windows published. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-boost-beach-beach-6120",
+                  "code": "BEACH-6120",
+                  "label": "BEACH-6120",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "12'0\"",
+                    "pieces": 4,
+                    "handType": "two-hand"
+                  }
+                },
+                {
+                  "id": "rod-echo-boost-beach-beach-7121",
+                  "code": "BEACH-7121",
+                  "label": "BEACH-7121",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "12'1\"",
+                    "pieces": 4,
+                    "handType": "two-hand"
+                  }
+                },
+                {
+                  "id": "rod-echo-boost-beach-beach-8122",
+                  "code": "BEACH-8122",
+                  "label": "BEACH-8122",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "12'2\"",
+                    "pieces": 4,
+                    "handType": "two-hand"
+                  }
+                },
+                {
+                  "id": "rod-echo-boost-beach-beach-9122",
+                  "code": "BEACH-9122",
+                  "label": "BEACH-9122",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "12'2\"",
+                    "pieces": 4,
+                    "handType": "two-hand"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Compact Spey",
+              "action": "medium-fast",
+              "series": "spey",
+              "note": "Skagit 390-420 / 450-480 / 510-540 gr for 6 / 7 / 8 wt. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-compact-spey-cs-6120",
+                  "code": "CS-6120",
+                  "label": "CS-6120",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "12'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-compact-spey-cs-7120",
+                  "code": "CS-7120",
+                  "label": "CS-7120",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "12'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-compact-spey-cs-8120",
+                  "code": "CS-8120",
+                  "label": "CS-8120",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "12'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "King",
+              "action": "medium-fast",
+              "series": "spey",
+              "note": "Big-water spey, Skagit 660 gr (9 wt) and 720 gr (10 wt); no Scandi rating. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-king-king-9130",
+                  "code": "KING-9130",
+                  "label": "KING-9130",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "13'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-king-king-10130",
+                  "code": "KING-10130",
+                  "label": "KING-10130",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "13'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "SR",
+              "action": "fast",
+              "series": "spey",
+              "note": "Short two-handers, Skagit 180-210 (3 wt) to 480-510 gr (8 wt). Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-sr-sr-3106",
+                  "code": "SR-3106",
+                  "label": "SR-3106",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "10'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-sr-sr-4106",
+                  "code": "SR-4106",
+                  "label": "SR-4106",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "10'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-sr-sr-5108",
+                  "code": "SR-5108",
+                  "label": "SR-5108",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "10'8\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-sr-sr-61010",
+                  "code": "SR-61010",
+                  "label": "SR-61010",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "10'10\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-sr-sr-71010",
+                  "code": "SR-71010",
+                  "label": "SR-71010",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "10'10\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-sr-sr-81010",
+                  "code": "SR-81010",
+                  "label": "SR-81010",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "10'10\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Fiberglass Spey",
+              "action": "medium-fast",
+              "material": "fiberglass",
+              "series": "spey",
+              "note": "Glass two-handers; Skagit 270 / 425 / 500 gr, Scandi 250 / 400 / 470 gr. Codes are Echo's own.",
+              "variants": [
+                {
+                  "id": "rod-echo-fiberglass-spey-fgs-3108",
+                  "code": "FGS-3108",
+                  "label": "FGS-3108",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "10'8\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-fiberglass-spey-fgs-61110",
+                  "code": "FGS-61110",
+                  "label": "FGS-61110",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "11'10\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-echo-fiberglass-spey-fgs-7120",
+                  "code": "FGS-7120",
+                  "label": "FGS-7120",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "12'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                }
+              ]
+            }
+          ]
+        },
         {
           "brand": "G. Loomis",
           "logo": {
@@ -6252,6 +7698,1110 @@
                     "lineWeight": 9,
                     "length": "9'0\"",
                     "pieces": 4
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "brand": "Temple Fork Outfitters",
+          "models": [
+            {
+              "model": "Legacy",
+              "action": "fast",
+              "material": "graphite",
+              "waterType": "freshwater",
+              "series": "flagship",
+              "note": "Carbon blank with Kevlar and graphene reinforcement, for distance and wind. TFO rates it extra-fast; carried as fast, the top of the catalog's action scale. The 06 91 is the 6 wt with handle C (fighting butt). Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-tf-03-80-4-le",
+                  "code": "TF 03 80 4 LE",
+                  "label": "TF 03 80 4 LE",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-tf-04-86-4-le",
+                  "code": "TF 04 86 4 LE",
+                  "label": "TF 04 86 4 LE",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-tf-04-90-4-le",
+                  "code": "TF 04 90 4 LE",
+                  "label": "TF 04 90 4 LE",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-tf-05-86-4-le",
+                  "code": "TF 05 86 4 LE",
+                  "label": "TF 05 86 4 LE",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-tf-05-90-4-le",
+                  "code": "TF 05 90 4 LE",
+                  "label": "TF 05 90 4 LE",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-tf-06-90-4-le",
+                  "code": "TF 06 90 4 LE",
+                  "label": "TF 06 90 4 LE",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-tf-06-91-4-le",
+                  "code": "TF 06 91 4 LE",
+                  "label": "TF 06 91 4 LE",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-tf-07-90-4-le",
+                  "code": "TF 07 90 4 LE",
+                  "label": "TF 07 90 4 LE",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-tf-08-90-4-le",
+                  "code": "TF 08 90 4 LE",
+                  "label": "TF 08 90 4 LE",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Solution",
+              "action": "medium-fast",
+              "material": "graphite",
+              "waterType": "freshwater",
+              "note": "Higher-grade high-modulus graphite than TFO's usual blanks. The 7 wt 10' code is printed by TFO as \"TF 07 10 0 4 SN\" and kept verbatim. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-solution-tf-03-80-4-sn",
+                  "code": "TF 03 80 4 SN",
+                  "label": "TF 03 80 4 SN",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-solution-tf-04-86-4-sn",
+                  "code": "TF 04 86 4 SN",
+                  "label": "TF 04 86 4 SN",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-solution-tf-04-90-4-sn",
+                  "code": "TF 04 90 4 SN",
+                  "label": "TF 04 90 4 SN",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-solution-tf-05-86-4-sn",
+                  "code": "TF 05 86 4 SN",
+                  "label": "TF 05 86 4 SN",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-solution-tf-05-90-4-sn",
+                  "code": "TF 05 90 4 SN",
+                  "label": "TF 05 90 4 SN",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-solution-tf-05-96-4-sn",
+                  "code": "TF 05 96 4 SN",
+                  "label": "TF 05 96 4 SN",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-solution-tf-06-90-4-sn",
+                  "code": "TF 06 90 4 SN",
+                  "label": "TF 06 90 4 SN",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-solution-tf-06-91-4-sn",
+                  "code": "TF 06 91 4 SN",
+                  "label": "TF 06 91 4 SN",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-solution-tf-07-10-0-4-sn",
+                  "code": "TF 07 10 0 4 SN",
+                  "label": "TF 07 10 0 4 SN",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-solution-tf-07-90-4-sn",
+                  "code": "TF 07 90 4 SN",
+                  "label": "TF 07 90 4 SN",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-solution-tf-08-90-4-sn",
+                  "code": "TF 08 90 4 SN",
+                  "label": "TF 08 90 4 SN",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Elevare",
+              "action": "fast",
+              "material": "graphite",
+              "waterType": "freshwater",
+              "note": "Very high modulus graphite, 10' to 11' trout rods. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-elevare-tf-02-10-0-4-el",
+                  "code": "TF 02 10 0 4 EL",
+                  "label": "TF 02 10 0 4 EL",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-elevare-tf-03-10-0-4-el",
+                  "code": "TF 03 10 0 4 EL",
+                  "label": "TF 03 10 0 4 EL",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-elevare-tf-03-10-6-4-el",
+                  "code": "TF 03 10 6 4 EL",
+                  "label": "TF 03 10 6 4 EL",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "10'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-elevare-tf-04-11-0-4-el",
+                  "code": "TF 04 11 0 4 EL",
+                  "label": "TF 04 11 0 4 EL",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "11'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Blue Ribbon",
+              "action": "medium-fast",
+              "material": "graphite",
+              "waterType": "freshwater",
+              "note": "Intermediate-modulus carbon, chestnut finish. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-blue-ribbon-tf-02-76-4-br",
+                  "code": "TF 02 76 4 BR",
+                  "label": "TF 02 76 4 BR",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "7'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blue-ribbon-tf-03-80-4-br",
+                  "code": "TF 03 80 4 BR",
+                  "label": "TF 03 80 4 BR",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blue-ribbon-tf-03-10-4-br",
+                  "code": "TF 03 10 4 BR",
+                  "label": "TF 03 10 4 BR",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blue-ribbon-tf-04-86-4-br",
+                  "code": "TF 04 86 4 BR",
+                  "label": "TF 04 86 4 BR",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blue-ribbon-tf-04-90-4-br",
+                  "code": "TF 04 90 4 BR",
+                  "label": "TF 04 90 4 BR",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blue-ribbon-tf-04-10-4-br",
+                  "code": "TF 04 10 4 BR",
+                  "label": "TF 04 10 4 BR",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blue-ribbon-tf-05-90-4-br",
+                  "code": "TF 05 90 4 BR",
+                  "label": "TF 05 90 4 BR",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blue-ribbon-tf-05-10-4-br",
+                  "code": "TF 05 10 4 BR",
+                  "label": "TF 05 10 4 BR",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blue-ribbon-tf-06-90-4-br",
+                  "code": "TF 06 90 4 BR",
+                  "label": "TF 06 90 4 BR",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blue-ribbon-tf-06-91-4-br",
+                  "code": "TF 06 91 4 BR",
+                  "label": "TF 06 91 4 BR",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blue-ribbon-tf-07-90-4-br",
+                  "code": "TF 07 90 4 BR",
+                  "label": "TF 07 90 4 BR",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "BC Big Fly",
+              "action": "fast",
+              "material": "graphite",
+              "waterType": "all-water",
+              "note": "High-modulus big-fly rod. TFO grain ratings: 250-350 gr (8 wt), 350-450 (10), 450-550 (12). TFO rates it extra-fast; carried as fast, the top of the catalog's action scale. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-bc-big-fly-tf-08-90-4-bf",
+                  "code": "TF 08 90 4 BF",
+                  "label": "TF 08 90 4 BF",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-bc-big-fly-tf-10-90-4-bf",
+                  "code": "TF 10 90 4 BF",
+                  "label": "TF 10 90 4 BF",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-bc-big-fly-tf-12-90-4-bf",
+                  "code": "TF 12 90 4 BF",
+                  "label": "TF 12 90 4 BF",
+                  "specs": {
+                    "lineWeight": 12,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Pro III",
+              "action": "medium",
+              "waterType": "all-water",
+              "note": "Moderate-action all-rounder, 3 to 10 wt. TFO states no blank material on the page. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-tf-03-76-4-p3",
+                  "code": "TF 03 76 4 P3",
+                  "label": "TF 03 76 4 P3",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "7'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-tf-04-80-4-p3",
+                  "code": "TF 04 80 4 P3",
+                  "label": "TF 04 80 4 P3",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-tf-04-86-4-p3",
+                  "code": "TF 04 86 4 P3",
+                  "label": "TF 04 86 4 P3",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-tf-04-90-4-p3",
+                  "code": "TF 04 90 4 P3",
+                  "label": "TF 04 90 4 P3",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-tf-05-86-4-p3",
+                  "code": "TF 05 86 4 P3",
+                  "label": "TF 05 86 4 P3",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-tf-05-90-4-p3",
+                  "code": "TF 05 90 4 P3",
+                  "label": "TF 05 90 4 P3",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-tf-06-90-4-p3",
+                  "code": "TF 06 90 4 P3",
+                  "label": "TF 06 90 4 P3",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-tf-06-91-4-p3",
+                  "code": "TF 06 91 4 P3",
+                  "label": "TF 06 91 4 P3",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-tf-07-90-4-p3",
+                  "code": "TF 07 90 4 P3",
+                  "label": "TF 07 90 4 P3",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-tf-08-90-4-p3",
+                  "code": "TF 08 90 4 P3",
+                  "label": "TF 08 90 4 P3",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-tf-09-90-4-p3",
+                  "code": "TF 09 90 4 P3",
+                  "label": "TF 09 90 4 P3",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-tf-10-90-4-p3",
+                  "code": "TF 10 90 4 P3",
+                  "label": "TF 10 90 4 P3",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Stealth",
+              "action": "fast",
+              "material": "graphite",
+              "waterType": "freshwater",
+              "note": "High-modulus carbon, matte green, down-locking seat: TFO's tight-line nymphing rods. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-stealth-tf-02-10-4-st",
+                  "code": "TF 02 10 4 ST",
+                  "label": "TF 02 10 4 ST",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-stealth-tf-03-106-4-st",
+                  "code": "TF 03 106 4 ST",
+                  "label": "TF 03 106 4 ST",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "10'6\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Bug Launcher",
+              "action": "medium-fast",
+              "material": "graphite",
+              "waterType": "all-water",
+              "series": "entry",
+              "note": "Two-piece starter rods, dual-rated 4-5 wt and 5-6 wt; lineWeight carries the lower figure. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-bug-launcher-tf-bl-45",
+                  "code": "TF BL 45",
+                  "label": "TF BL 45",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "7'0\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-bug-launcher-tf-bl-56",
+                  "code": "TF BL 56",
+                  "label": "TF BL 56",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "8'0\"",
+                    "pieces": 2
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Dispatch",
+              "action": "medium-fast",
+              "waterType": "all-water",
+              "series": "entry",
+              "note": "Progression rod: half wells on 4 to 6 wt, full wells and fighting butt on the 8 wt. TFO states no blank material. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-dispatch-tf-04-86-4-dh",
+                  "code": "TF 04 86 4 DH",
+                  "label": "TF 04 86 4 DH",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-dispatch-tf-05-90-4-dh",
+                  "code": "TF 05 90 4 DH",
+                  "label": "TF 05 90 4 DH",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-dispatch-tf-06-90-4-dh",
+                  "code": "TF 06 90 4 DH",
+                  "label": "TF 06 90 4 DH",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-dispatch-tf-08-90-4-dh",
+                  "code": "TF 08 90 4 DH",
+                  "label": "TF 08 90 4 DH",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Moment",
+              "action": "fast",
+              "material": "graphite",
+              "waterType": "saltwater",
+              "series": "saltwater flagship",
+              "note": "Unsanded, unpainted blank with Kevlar weave against ovaling. TFO rates it extra-fast; carried as fast, the top of the catalog's action scale. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-moment-tf-06-90-4-mt",
+                  "code": "TF 06 90 4 MT",
+                  "label": "TF 06 90 4 MT",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-moment-tf-07-90-4-mt",
+                  "code": "TF 07 90 4 MT",
+                  "label": "TF 07 90 4 MT",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-moment-tf-08-90-4-mt",
+                  "code": "TF 08 90 4 MT",
+                  "label": "TF 08 90 4 MT",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-moment-tf-09-90-4-mt",
+                  "code": "TF 09 90 4 MT",
+                  "label": "TF 09 90 4 MT",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-moment-tf-10-90-4-mt",
+                  "code": "TF 10 90 4 MT",
+                  "label": "TF 10 90 4 MT",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-moment-tf-11-90-4-mt",
+                  "code": "TF 11 90 4 MT",
+                  "label": "TF 11 90 4 MT",
+                  "specs": {
+                    "lineWeight": 11,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-moment-tf-12-90-4-mt",
+                  "code": "TF 12 90 4 MT",
+                  "label": "TF 12 90 4 MT",
+                  "specs": {
+                    "lineWeight": 12,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Blitz",
+              "action": "fast",
+              "material": "graphite",
+              "waterType": "saltwater",
+              "note": "High-modulus carbon with an embedded Kevlar double helix. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-blitz-tf-06-90-4-bz",
+                  "code": "TF 06 90 4 BZ",
+                  "label": "TF 06 90 4 BZ",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blitz-tf-07-90-4-bz",
+                  "code": "TF 07 90 4 BZ",
+                  "label": "TF 07 90 4 BZ",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blitz-tf-08-90-4-bz",
+                  "code": "TF 08 90 4 BZ",
+                  "label": "TF 08 90 4 BZ",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blitz-tf-09-90-4-bz",
+                  "code": "TF 09 90 4 BZ",
+                  "label": "TF 09 90 4 BZ",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blitz-tf-10-90-4-bz",
+                  "code": "TF 10 90 4 BZ",
+                  "label": "TF 10 90 4 BZ",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blitz-tf-11-90-4-bz",
+                  "code": "TF 11 90 4 BZ",
+                  "label": "TF 11 90 4 BZ",
+                  "specs": {
+                    "lineWeight": 11,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-blitz-tf-12-90-4-bz",
+                  "code": "TF 12 90 4 BZ",
+                  "label": "TF 12 90 4 BZ",
+                  "specs": {
+                    "lineWeight": 12,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Mangrove Coast",
+              "action": "medium-fast",
+              "waterType": "saltwater",
+              "note": "TFO states no blank material on the page. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-mangrove-coast-tf-06-90-4-mc",
+                  "code": "TF 06 90 4 MC",
+                  "label": "TF 06 90 4 MC",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-mangrove-coast-tf-07-90-4-mc",
+                  "code": "TF 07 90 4 MC",
+                  "label": "TF 07 90 4 MC",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-mangrove-coast-tf-08-90-4-mc",
+                  "code": "TF 08 90 4 MC",
+                  "label": "TF 08 90 4 MC",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-mangrove-coast-tf-09-90-4-mc",
+                  "code": "TF 09 90 4 MC",
+                  "label": "TF 09 90 4 MC",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-mangrove-coast-tf-10-90-4-mc",
+                  "code": "TF 10 90 4 MC",
+                  "label": "TF 10 90 4 MC",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-mangrove-coast-tf-11-90-4-mc",
+                  "code": "TF 11 90 4 MC",
+                  "label": "TF 11 90 4 MC",
+                  "specs": {
+                    "lineWeight": 11,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-mangrove-coast-tf-12-90-4-mc",
+                  "code": "TF 12 90 4 MC",
+                  "label": "TF 12 90 4 MC",
+                  "specs": {
+                    "lineWeight": 12,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Bluewater SG",
+              "action": "fast",
+              "material": "graphite/S-glass hybrid",
+              "waterType": "saltwater",
+              "series": "big-fish",
+              "note": "Carbon upper, S-glass lower for lifting power. Rated by range: Baby 8-10 wt (300-400 gr), LD 10-12 (400-500), MD 13-15 (500-650), HD 16+ (700-1000); lineWeight carries the lower figure. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-bluewater-sg-tf-bwsg-baby",
+                  "code": "TF BWSG BABY",
+                  "label": "TF BWSG BABY",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-bluewater-sg-tf-bwsg-ld",
+                  "code": "TF BWSG LD",
+                  "label": "TF BWSG LD",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-bluewater-sg-tf-bwsg-md",
+                  "code": "TF BWSG MD",
+                  "label": "TF BWSG MD",
+                  "specs": {
+                    "lineWeight": 13,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-bluewater-sg-tf-bwsg-hd",
+                  "code": "TF BWSG HD",
+                  "label": "TF BWSG HD",
+                  "specs": {
+                    "lineWeight": 16,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Legacy Two Hand",
+              "action": "fast",
+              "material": "graphite",
+              "series": "spey",
+              "note": "Two-handed Legacy with the Kevlar weave. Grain windows: 180-225 (2 wt), 200-250 (3), 250-325 (4), 350-425 (6), 425-500 (7), 475-550 (8). 2 to 4 wt carried as trout spey. TFO rates it extra-fast; carried as fast, the top of the catalog's action scale. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-two-hand-tf-02-106-4-le",
+                  "code": "TF 02 106 4 LE",
+                  "label": "TF 02 106 4 LE",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "10'6\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-two-hand-tf-03-110-4-le",
+                  "code": "TF 03 110 4 LE",
+                  "label": "TF 03 110 4 LE",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-two-hand-tf-04-113-4-le",
+                  "code": "TF 04 113 4 LE",
+                  "label": "TF 04 113 4 LE",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "11'3\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-two-hand-tf-06-110-4-le",
+                  "code": "TF 06 110 4 LE",
+                  "label": "TF 06 110 4 LE",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-two-hand-tf-07-110-4-le",
+                  "code": "TF 07 110 4 LE",
+                  "label": "TF 07 110 4 LE",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-legacy-two-hand-tf-08-116-4-le",
+                  "code": "TF 08 116 4 LE",
+                  "label": "TF 08 116 4 LE",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "11'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Pro III Two Hand",
+              "action": "medium",
+              "material": "graphite",
+              "series": "spey",
+              "note": "Moderate two-handers. Grain windows: 180-270 (2 wt), 220-300 (4), 400-500 (6), 450-550 (7, both lengths), 500-600 (8). 2 and 4 wt carried as trout spey. Codes are TFO's own.",
+              "variants": [
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-two-hand-tf-02-110-4-p3",
+                  "code": "TF 02 110 4 P3",
+                  "label": "TF 02 110 4 P3",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-two-hand-tf-04-110-4-p3",
+                  "code": "TF 04 110 4 P3",
+                  "label": "TF 04 110 4 P3",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-two-hand-tf-06-110-4-p3",
+                  "code": "TF 06 110 4 P3",
+                  "label": "TF 06 110 4 P3",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-two-hand-tf-07-110-4-p3",
+                  "code": "TF 07 110 4 P3",
+                  "label": "TF 07 110 4 P3",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-two-hand-tf-08-110-4-p3",
+                  "code": "TF 08 110 4 P3",
+                  "label": "TF 08 110 4 P3",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-temple-fork-outfitters-pro-iii-two-hand-tf-07-130-4-p3",
+                  "code": "TF 07 130 4 P3",
+                  "label": "TF 07 130 4 P3",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "13'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
                   }
                 }
               ]
