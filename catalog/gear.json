@@ -1,7 +1,7 @@
 {
   "schemaVersion": "2.0.0",
-  "catalogVersion": "2026.10.31",
-  "generatedAt": "2026-10-31T00:00:00Z",
+  "catalogVersion": "2026.11.14",
+  "generatedAt": "2026-11-14T00:00:00Z",
   "app": "AnglerBook",
   "publisher": "GLYSK OÜ",
   "copyright": "© 2026 GLYSK OÜ. Reference data for the AnglerBook application.",
@@ -9,8 +9,8 @@
   "counts": {
     "kinds": 14,
     "brands": 73,
-    "models": 391,
-    "variants": 1902,
+    "models": 419,
+    "variants": 1930,
     "byKind": {
       "rod": 608,
       "reel": 223,
@@ -21,7 +21,7 @@
       "fly": 40,
       "waders": 90,
       "boots": 112,
-      "pack": 18,
+      "pack": 46,
       "net": 31,
       "tool": 11,
       "accessory": 12,
@@ -21131,6 +21131,7 @@
           "models": [
             {
               "model": "Thunderhead Sling",
+              "note": "Fishpond names it the Thunderhead Submersible Sling. 13 L, 1.8 lb. Fully waterproof TRU Zip main compartment, marketed as submersible; no IP rating published. 900D TPU-coated NewStream fabric from recycled bottles. The newer Thunderhead HD Sling (15 L) sits alongside it in the range.",
               "variants": [
                 {
                   "id": "pack-fishpond-thunderhead-sling-one-size",
@@ -21138,14 +21139,16 @@
                   "label": "One Size",
                   "specs": {
                     "type": "sling",
-                    "capacity": "medium",
-                    "waterproof": true
+                    "capacity": "13L",
+                    "waterproof": true,
+                    "submersible": true
                   }
                 }
               ]
             },
             {
               "model": "Summit Sling",
+              "note": "The original Summit Sling. Fishpond's current range carries the Summit Sling 2.0 (9 L) instead; kept because anglers still own it.",
               "variants": [
                 {
                   "id": "pack-fishpond-summit-sling-one-size",
@@ -21160,6 +21163,7 @@
             },
             {
               "model": "Flathead Sling",
+              "note": "No longer sold as a pack: as of 2026-11-14 Fishpond lists only its replacement shoulder strap. Kept because anglers still own it.",
               "variants": [
                 {
                   "id": "pack-fishpond-flathead-sling-one-size",
@@ -21168,6 +21172,444 @@
                   "specs": {
                     "type": "sling",
                     "capacity": "medium"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Thunderhead HD Sling",
+              "note": "HD generation of the Thunderhead line. 15 L, 1.78 lb. Fully submersible main compartment with a waterproof TIZIP closure; no IP rating published. TPU-laminated 1000D recycled high-tenacity polyester ripstop.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-thunderhead-hd-sling-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "sling",
+                    "capacity": "15L",
+                    "waterproof": true,
+                    "submersible": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Stormshadow Sling Pack",
+              "note": "10 L, 1.85 lb. Waterproof TPU-coated recycled polyester and coated zippers, plus one waterproof TRU Zip pocket; Fishpond does not call the pack itself submersible and publishes no IP rating.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-stormshadow-sling-pack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "sling",
+                    "capacity": "10L",
+                    "waterResistant": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Summit Sling 2.0",
+              "note": "Successor to the Summit Sling. 9 L, 2 lb. Coated water-resistant YKK zippers only; no waterproof claim.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-summit-sling-2-0-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "sling",
+                    "capacity": "9L"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Thunderhead Submersible Backpack",
+              "note": "28 L, 3.05 lb. Fully waterproof TRU Zip main compartment, marketed as submersible; no IP rating published. Front pocket is water-resistant only. 900D TPU-coated NewStream fabric from recycled bottles.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-thunderhead-submersible-backpack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "backpack",
+                    "capacity": "28L",
+                    "waterproof": true,
+                    "submersible": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Thunderhead HD Backpack",
+              "note": "HD generation of the Thunderhead line. 30 L, 3.2 lb. Fully submersible construction with a waterproof TIZIP main closure; no IP rating published. TPU-laminated 1000D recycled high-tenacity polyester ripstop.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-thunderhead-hd-backpack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "backpack",
+                    "capacity": "30L",
+                    "waterproof": true,
+                    "submersible": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Wind River Roll-Top Backpack",
+              "note": "38 L maximum, 3.6 lb. Waterproof roll-top main compartment; Fishpond does not call this pack submersible and publishes no IP rating. 900D TPU-coated NewStream fabric from recycled bottles.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-wind-river-roll-top-backpack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "backpack",
+                    "capacity": "38L",
+                    "waterproof": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Wind River HD Roll-Top Backpack",
+              "note": "30 L, 3.68 lb. Roll-top closure over a TPU-laminated body; Fishpond makes no waterproof or submersible claim for it. TPU-laminated 1000D recycled high-tenacity polyester ripstop.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-wind-river-hd-roll-top-backpack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "backpack",
+                    "capacity": "30L"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Firehole Backpack",
+              "note": "26 L, 2.7 lb. Carries water storage and a stowable Hypalon wader/boot pouch; no waterproof claim. Recycled Cyclepond nylon 420D.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-firehole-backpack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "backpack",
+                    "capacity": "26L"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Ridgeline Backpack",
+              "note": "15 L, 1.75 lb. Accepts Fishpond chest packs; no waterproof claim. Recycled Cyclepond nylon 210D.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-ridgeline-backpack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "backpack",
+                    "capacity": "15L"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Thunderhead Submersible Chest Pack",
+              "note": "5 L, 1.05 lb. Fully waterproof TRU Zip main compartment, marketed as submersible; no IP rating published. 900D TPU-coated NewStream fabric from recycled bottles.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-thunderhead-submersible-chest-pack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "chest",
+                    "capacity": "5L",
+                    "waterproof": true,
+                    "submersible": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Thunderhead HD Chest Pack",
+              "note": "HD generation of the Thunderhead line. 4 L, 1.04 lb. Fully submersible main compartment with a waterproof TIZIP closure; no IP rating published. Clips to compatible Fishpond backpacks and the Tech Pack. TPU-laminated 1000D recycled high-tenacity polyester ripstop.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-thunderhead-hd-chest-pack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "chest",
+                    "capacity": "4L",
+                    "waterproof": true,
+                    "submersible": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Stormshadow Chest Pack",
+              "note": "3 L, 1.4 lb. Waterproof TPU-coated recycled polyester with one waterproof TRU Zip pocket; Fishpond describes the pack as water-resistant overall and publishes no IP rating.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-stormshadow-chest-pack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "chest",
+                    "capacity": "3L",
+                    "waterResistant": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Cross-Current Chest Pack",
+              "note": "8 L, 1.7 lb, with a separate back panel. No waterproof claim. Recycled Cyclepond nylon 210D.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-cross-current-chest-pack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "chest",
+                    "capacity": "8L"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Canyon Creek Chest Pack",
+              "note": "2.5 L, 1 lb. Stand-alone or clipped to Fishpond backpacks; no waterproof claim. Recycled Cyclepond nylon 420D.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-canyon-creek-chest-pack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "chest",
+                    "capacity": "2.5L"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "San Juan Vertical Chest Pack",
+              "note": "2 L. Entry-level vertical chest pack; no waterproof claim, fabric and weight not published.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-san-juan-vertical-chest-pack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "chest",
+                    "capacity": "2L"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Thunderhead Submersible Lumbar",
+              "note": "10 L, 1.9 lb, waist 29-58 in. Fully waterproof TRU Zip main compartment, marketed as submersible; no IP rating published. 900D TPU-coated NewStream fabric from recycled bottles.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-thunderhead-submersible-lumbar-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "lumbar",
+                    "capacity": "10L",
+                    "waterproof": true,
+                    "submersible": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Thunderhead Submersible Lumbar Small",
+              "note": "4.5 L, 1.3 lb, waist 29-58 in. Fully waterproof TRU Zip main compartment, marketed as submersible; no IP rating published. Front pocket is water-resistant only. 900D TPU-coated NewStream fabric from recycled bottles.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-thunderhead-submersible-lumbar-small-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "lumbar",
+                    "capacity": "4.5L",
+                    "waterproof": true,
+                    "submersible": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Thunderhead HD Lumbar",
+              "note": "HD generation of the Thunderhead line. 9 L, 1.52 lb. Fully submersible main compartment with a waterproof TIZIP closure; no IP rating published. TPU-laminated 1000D recycled high-tenacity polyester ripstop.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-thunderhead-hd-lumbar-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "lumbar",
+                    "capacity": "9L",
+                    "waterproof": true,
+                    "submersible": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Thunderhead HD Small Lumbar",
+              "note": "HD generation of the Thunderhead line. 5 L, 1.36 lb. Fully submersible main compartment with a waterproof TIZIP closure; no IP rating published. Works stand-alone or on a wading belt. TPU-laminated 1000D recycled high-tenacity polyester ripstop.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-thunderhead-hd-small-lumbar-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "lumbar",
+                    "capacity": "5L",
+                    "waterproof": true,
+                    "submersible": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Stormshadow Lumbar Pack",
+              "note": "8 L, 2 lb. Waterproof TPU-coated recycled polyester with one waterproof TRU Zip pocket; the main zipper is water-resistant only and Fishpond does not call the pack submersible.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-stormshadow-lumbar-pack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "lumbar",
+                    "capacity": "8L",
+                    "waterResistant": true
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Elkhorn Lumbar Pack",
+              "note": "5 L, 1.2 lb, waist 28-63 in. Water-resistant interior stash pocket only. Recycled Cyclepond nylon 210D.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-elkhorn-lumbar-pack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "lumbar",
+                    "capacity": "5L"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Waterdance Pro Guide Pack",
+              "note": "8 L, 2.1 lb. Worn as a lumbar or a chest pack; no waterproof claim. Recycled Cyclepond nylon 420D.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-waterdance-pro-guide-pack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "lumbar",
+                    "capacity": "8L"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Switchback 2.0 Wading System",
+              "note": "Foam wading belt with a net slot, a 2 L pack that slides along the belt rail, and a shoulder strap. 1.7 lb, waist 33-64 in. No waterproof claim. Recycled Cyclepond nylon 420D.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-switchback-2-0-wading-system-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "lumbar",
+                    "capacity": "2L"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Ridgeline Tech Pack",
+              "note": "Vest front plus a 15 L rear backpack (capacity quoted is the backpack; Fishpond gives none for the vest). 2.95 lb, one size fits most. No waterproof claim. Recycled Cyclepond nylon 420D.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-ridgeline-tech-pack-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "vest",
+                    "capacity": "15L"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Flint Hills Vest",
+              "note": "Mesh-panel fishing vest, 1.1 lb, one size with adjustable straps. No capacity published. Recycled Cyclepond nylon 210D.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-flint-hills-vest-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "vest"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Sagebrush Pro Mesh Vest",
+              "note": "Mesh vest with 17 pockets, 1.6 lb, one size fits most. No capacity published. Recycled Cyclepond nylon 210D.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-sagebrush-pro-mesh-vest-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "vest"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "FlyLite Women's Vest",
+              "note": "Women's mesh vest with 15 pockets and an integrated rod holder, 1.3 lb. No capacity or sizes published. Recycled Cyclepond nylon.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-flylite-women-s-vest-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "vest"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Tenderfoot Youth Vest",
+              "note": "Youth vest with 14 pockets, 1.05 lb, one size fits most with adjustable straps. No capacity published. Recycled Cyclepond nylon 210D.",
+              "variants": [
+                {
+                  "id": "pack-fishpond-tenderfoot-youth-vest-one-size",
+                  "code": "One Size",
+                  "label": "One Size",
+                  "specs": {
+                    "type": "vest"
                   }
                 }
               ]
