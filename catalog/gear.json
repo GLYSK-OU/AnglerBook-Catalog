@@ -9,10 +9,10 @@
   "counts": {
     "kinds": 14,
     "brands": 75,
-    "models": 436,
-    "variants": 2072,
+    "models": 442,
+    "variants": 2098,
     "byKind": {
-      "rod": 750,
+      "rod": 776,
       "reel": 223,
       "line": 439,
       "backing": 10,
@@ -6952,6 +6952,330 @@
                     "length": "11'0\"",
                     "pieces": 4,
                     "handType": "switch"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "DNA TroutSpey",
+              "material": "graphite",
+              "waterType": "freshwater",
+              "series": "trout-spey",
+              "note": "Two-handed trout rods with a traditional progressive taper, for swinging and skating flies on big water. Multi-modulus graphite, made to order.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-dna-troutspey-1163-4",
+                  "code": "1163-4",
+                  "label": "1163-4",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "11'6\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-troutspey-1164-4",
+                  "code": "1164-4",
+                  "label": "1164-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "11'6\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-troutspey-1195-4",
+                  "code": "1195-4",
+                  "label": "1195-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "11'9\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "DNA Short Spey",
+              "material": "graphite",
+              "series": "spey",
+              "note": "11'2\" two-handers for compact lines and shooting heads, quick recovery. T&T aims them at large migratory trout and light Atlantic salmon and steelhead.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-dna-short-spey-1126-4",
+                  "code": "1126-4",
+                  "label": "1126-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "11'2\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-short-spey-1127-4",
+                  "code": "1127-4",
+                  "label": "1127-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "11'2\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Lotic II",
+              "action": "medium",
+              "material": "fiberglass (S-glass)",
+              "waterType": "freshwater",
+              "note": "2026 successor to the Lotic: steeply tapered S-glass, three-piece, medium action per T&T's spec table (the copy also calls it progressive). Adds the 6'3\" 2 wt and 7'10\" 6 wt; the 6 wt has a full wells, fighting butt and metal seat.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-lotic-ii-632-3",
+                  "code": "632-3",
+                  "label": "632-3",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "6'3\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-lotic-ii-6103-3",
+                  "code": "6103-3",
+                  "label": "6103-3",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "6'10\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-lotic-ii-744-3",
+                  "code": "744-3",
+                  "label": "744-3",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "7'4\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-lotic-ii-7105-3",
+                  "code": "7105-3",
+                  "label": "7105-3",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "7'10\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-lotic-ii-7106-3",
+                  "code": "7106-3",
+                  "label": "7106-3",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "7'10\"",
+                    "pieces": 3
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Exocett Bluewater",
+              "material": "graphite",
+              "waterType": "saltwater",
+              "series": "big-fish",
+              "note": "Three-piece 8'4\" big-game rods, carbon and S-glass, progressive action. Dual-rated: 13/14 wt (500-600 gr) and 15/16 wt (600-750 gr); lineWeight carries the lower figure and the code carries both. IGFA-legal fighting butt.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-exocett-bluewater-8413-14-3",
+                  "code": "8413/14-3",
+                  "label": "8413/14-3",
+                  "specs": {
+                    "lineWeight": 13,
+                    "length": "8'4\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-exocett-bluewater-8415-16-3",
+                  "code": "8415/16-3",
+                  "label": "8415/16-3",
+                  "specs": {
+                    "lineWeight": 15,
+                    "length": "8'4\"",
+                    "pieces": 3
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Sextant Bamboo",
+              "material": "bamboo",
+              "waterType": "saltwater",
+              "note": "Saltwater bamboo, 8'3\", lines 8 to 11, built to order with two tips and a swelled butt. T&T rates the 2-piece fast and the 3-piece medium-fast (set per variant). Codes follow T&T's length-then-weight format; the page lists none.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-sextant-bamboo-838-2",
+                  "code": "838-2",
+                  "label": "838-2",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "8'3\"",
+                    "pieces": 2,
+                    "action": "fast"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-bamboo-838-3",
+                  "code": "838-3",
+                  "label": "838-3",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "8'3\"",
+                    "pieces": 3,
+                    "action": "medium-fast"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-bamboo-839-2",
+                  "code": "839-2",
+                  "label": "839-2",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "8'3\"",
+                    "pieces": 2,
+                    "action": "fast"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-bamboo-839-3",
+                  "code": "839-3",
+                  "label": "839-3",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "8'3\"",
+                    "pieces": 3,
+                    "action": "medium-fast"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-bamboo-8310-2",
+                  "code": "8310-2",
+                  "label": "8310-2",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "8'3\"",
+                    "pieces": 2,
+                    "action": "fast"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-bamboo-8310-3",
+                  "code": "8310-3",
+                  "label": "8310-3",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "8'3\"",
+                    "pieces": 3,
+                    "action": "medium-fast"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-bamboo-8311-2",
+                  "code": "8311-2",
+                  "label": "8311-2",
+                  "specs": {
+                    "lineWeight": 11,
+                    "length": "8'3\"",
+                    "pieces": 2,
+                    "action": "fast"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-bamboo-8311-3",
+                  "code": "8311-3",
+                  "label": "8311-3",
+                  "specs": {
+                    "lineWeight": 11,
+                    "length": "8'3\"",
+                    "pieces": 3,
+                    "action": "medium-fast"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Individualist",
+              "material": "bamboo",
+              "waterType": "freshwater",
+              "note": "Tonkin cane, 7'6\" for 4, 5 and 6 wt, 2 or 3 pieces, built to order with a matched extra tip and swelled butt. No action rating published. Codes follow T&T's length-then-weight format; the page lists none.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-individualist-764-2",
+                  "code": "764-2",
+                  "label": "764-2",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "7'6\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-individualist-764-3",
+                  "code": "764-3",
+                  "label": "764-3",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "7'6\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-individualist-765-2",
+                  "code": "765-2",
+                  "label": "765-2",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "7'6\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-individualist-765-3",
+                  "code": "765-3",
+                  "label": "765-3",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "7'6\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-individualist-766-2",
+                  "code": "766-2",
+                  "label": "766-2",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "7'6\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-individualist-766-3",
+                  "code": "766-3",
+                  "label": "766-3",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "7'6\"",
+                    "pieces": 3
                   }
                 }
               ]
