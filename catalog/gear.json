@@ -8,11 +8,11 @@
   "structure": "kind -> brand -> model -> variant(specs)",
   "counts": {
     "kinds": 14,
-    "brands": 73,
-    "models": 419,
-    "variants": 1930,
+    "brands": 75,
+    "models": 436,
+    "variants": 2072,
     "byKind": {
-      "rod": 608,
+      "rod": 750,
       "reel": 223,
       "line": 439,
       "backing": 10,
@@ -6259,6 +6259,706 @@
           ]
         },
         {
+          "brand": "Thomas & Thomas",
+          "models": [
+            {
+              "model": "Avantt II",
+              "action": "fast",
+              "material": "graphite",
+              "series": "flagship",
+              "note": "Second-generation Avantt, five premium fibres in T&T's aerospace resin. The 906, 907 and 908 are also sold with a metal seat and fighting butt; same blank, so one entry each. Codes are T&T's own: length then line weight, then pieces.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-863-4",
+                  "code": "863-4",
+                  "label": "863-4",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-864-4",
+                  "code": "864-4",
+                  "label": "864-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-904-4",
+                  "code": "904-4",
+                  "label": "904-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-905-4",
+                  "code": "905-4",
+                  "label": "905-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-906-4",
+                  "code": "906-4",
+                  "label": "906-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-966-4",
+                  "code": "966-4",
+                  "label": "966-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-907-4",
+                  "code": "907-4",
+                  "label": "907-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-908-4",
+                  "code": "908-4",
+                  "label": "908-4",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-1003-4",
+                  "code": "1003-4",
+                  "label": "1003-4",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-1004-4",
+                  "code": "1004-4",
+                  "label": "1004-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-1005-4",
+                  "code": "1005-4",
+                  "label": "1005-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-1006-4",
+                  "code": "1006-4",
+                  "label": "1006-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-avantt-ii-1007-4",
+                  "code": "1007-4",
+                  "label": "1007-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Paradigm",
+              "action": "medium",
+              "material": "graphite",
+              "waterType": "freshwater",
+              "series": "presentation",
+              "note": "Medium-flex dry-fly series. Codes are T&T's own: length then line weight, then pieces.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-paradigm-823-4",
+                  "code": "823-4",
+                  "label": "823-4",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "8'2\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-paradigm-844-4",
+                  "code": "844-4",
+                  "label": "844-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'4\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-paradigm-904-4",
+                  "code": "904-4",
+                  "label": "904-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-paradigm-905-4",
+                  "code": "905-4",
+                  "label": "905-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-paradigm-906-4",
+                  "code": "906-4",
+                  "label": "906-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Zone",
+              "action": "fast",
+              "material": "graphite",
+              "waterType": "all-water",
+              "series": "mid",
+              "note": "StratoTherm resin shared with the Avantt and Exocett at a lower price. T&T rates the 2 to 4 wt medium-fast (set per variant) and the 5 to 10 wt fast; 8 to 10 wt carry saltwater guides; the 10' 2 and 3 wt have down-locking seats for nymphing. Codes are T&T's own: length then line weight, then pieces.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-zone-1022-4",
+                  "code": "1022-4",
+                  "label": "1022-4",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "10'2\"",
+                    "pieces": 4,
+                    "action": "medium-fast"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-zone-1023-4",
+                  "code": "1023-4",
+                  "label": "1023-4",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "10'2\"",
+                    "pieces": 4,
+                    "action": "medium-fast"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-zone-864-4",
+                  "code": "864-4",
+                  "label": "864-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'6\"",
+                    "pieces": 4,
+                    "action": "medium-fast"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-zone-904-4",
+                  "code": "904-4",
+                  "label": "904-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 4,
+                    "action": "medium-fast"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-zone-1004-4",
+                  "code": "1004-4",
+                  "label": "1004-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "10'0\"",
+                    "pieces": 4,
+                    "action": "medium-fast"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-zone-905-4",
+                  "code": "905-4",
+                  "label": "905-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-zone-906-4",
+                  "code": "906-4",
+                  "label": "906-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-zone-907-4",
+                  "code": "907-4",
+                  "label": "907-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-zone-1007-4",
+                  "code": "1007-4",
+                  "label": "1007-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-zone-908-4",
+                  "code": "908-4",
+                  "label": "908-4",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-zone-909-4",
+                  "code": "909-4",
+                  "label": "909-4",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-zone-910-4",
+                  "code": "910-4",
+                  "label": "910-4",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Sextant",
+              "action": "fast",
+              "material": "graphite",
+              "waterType": "saltwater",
+              "series": "saltwater flagship",
+              "note": "T&T's saltwater flagship. Each weight is sold with standard titanium, RECoil or CeRECoil guides; same blank, so one entry each. T&T lists no codes on this page; these follow its length-then-weight format.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-sextant-906-4",
+                  "code": "906-4",
+                  "label": "906-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-907-4",
+                  "code": "907-4",
+                  "label": "907-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-908-4",
+                  "code": "908-4",
+                  "label": "908-4",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-909-4",
+                  "code": "909-4",
+                  "label": "909-4",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-910-4",
+                  "code": "910-4",
+                  "label": "910-4",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-911-4",
+                  "code": "911-4",
+                  "label": "911-4",
+                  "specs": {
+                    "lineWeight": 11,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-sextant-912-4",
+                  "code": "912-4",
+                  "label": "912-4",
+                  "specs": {
+                    "lineWeight": 12,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Exocett 88",
+              "material": "graphite",
+              "waterType": "saltwater",
+              "note": "8'8\" multi-modulus carbon and S-glass blank with a progressive action. T&T rates each by line weight and grain: 160 / 200 / 250 / 300 / 350 / 400 gr for 6 to 11 wt.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-exocett-88-exocett88-160",
+                  "code": "EXOCETT88-160",
+                  "label": "EXOCETT88-160",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "8'8\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-exocett-88-exocett88-200",
+                  "code": "EXOCETT88-200",
+                  "label": "EXOCETT88-200",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "8'8\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-exocett-88-exocett88-250",
+                  "code": "EXOCETT88-250",
+                  "label": "EXOCETT88-250",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "8'8\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-exocett-88-exocett88-300",
+                  "code": "EXOCETT88-300",
+                  "label": "EXOCETT88-300",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "8'8\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-exocett-88-exocett88-350",
+                  "code": "EXOCETT88-350",
+                  "label": "EXOCETT88-350",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "8'8\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-exocett-88-exocett88-400",
+                  "code": "EXOCETT88-400",
+                  "label": "EXOCETT88-400",
+                  "specs": {
+                    "lineWeight": 11,
+                    "length": "8'8\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Exocett Surf",
+              "material": "graphite",
+              "waterType": "saltwater",
+              "series": "specialty",
+              "note": "Two-handed overhead surf rod on a StratoTherm blank, built for overweight shooting heads. Sold with three guide options per weight; same blank, so one entry each.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-exocett-surf-11210-4",
+                  "code": "11210-4",
+                  "label": "11210-4",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "11'2\"",
+                    "pieces": 4,
+                    "handType": "two-hand overhead"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-exocett-surf-11212-4",
+                  "code": "11212-4",
+                  "label": "11212-4",
+                  "specs": {
+                    "lineWeight": 12,
+                    "length": "11'2\"",
+                    "pieces": 4,
+                    "handType": "two-hand overhead"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "DNA Spey",
+              "material": "graphite",
+              "series": "spey",
+              "note": "Progressive-action multi-modulus spey rods. Suffix XF suits Scandi and shooting heads, XD sustained-anchor Skagit; unsuffixed models are the Classic all-rounders. T&T publishes no grain windows.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-dna-spey-1177-4xf",
+                  "code": "1177-4XF",
+                  "label": "1177-4XF",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "11'7\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-spey-1208-4xd",
+                  "code": "1208-4XD",
+                  "label": "1208-4XD",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "12'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-spey-1266-4",
+                  "code": "1266-4",
+                  "label": "1266-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "12'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-spey-1267-4xf",
+                  "code": "1267-4XF",
+                  "label": "1267-4XF",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "12'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-spey-1298-4xf",
+                  "code": "1298-4XF",
+                  "label": "1298-4XF",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "12'9\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-spey-1307-4",
+                  "code": "1307-4",
+                  "label": "1307-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "13'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-spey-1356-4",
+                  "code": "1356-4",
+                  "label": "1356-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "13'5\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-spey-1368-4",
+                  "code": "1368-4",
+                  "label": "1368-4",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "13'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-spey-1477-4",
+                  "code": "1477-4",
+                  "label": "1477-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "14'7\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-spey-1409-5",
+                  "code": "1409-5",
+                  "label": "1409-5",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "14'0\"",
+                    "pieces": 5,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-spey-1510-5",
+                  "code": "1510-5",
+                  "label": "1510-5",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "15'0\"",
+                    "pieces": 5,
+                    "handType": "spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "DNA Switch",
+              "action": "medium-fast",
+              "material": "graphite",
+              "series": "switch",
+              "note": "Switch rods for one- or two-handed casting, big-water trout to small-stream steelhead.",
+              "variants": [
+                {
+                  "id": "rod-thomas-thomas-dna-switch-1006-4",
+                  "code": "1006-4",
+                  "label": "1006-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "10'0\"",
+                    "pieces": 4,
+                    "handType": "switch"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-switch-1007-4",
+                  "code": "1007-4",
+                  "label": "1007-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "10'0\"",
+                    "pieces": 4,
+                    "handType": "switch"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-switch-1106-4",
+                  "code": "1106-4",
+                  "label": "1106-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "switch"
+                  }
+                },
+                {
+                  "id": "rod-thomas-thomas-dna-switch-1107-4",
+                  "code": "1107-4",
+                  "label": "1107-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "switch"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
           "brand": "Ventures Fly Co",
           "logo": {
             "domain": "venturesflyco.com",
@@ -7263,6 +7963,926 @@
                     "lineWeight": 12,
                     "length": "8'8\"",
                     "pieces": 4
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "brand": "Winston",
+          "models": [
+            {
+              "model": "Air 2",
+              "action": "fast",
+              "material": "graphite (nano resin)",
+              "waterType": "freshwater",
+              "series": "flagship",
+              "note": "Winston's fast-action flagship: AIR 2 graphite with nano-particle resin. Cigar grip to 9'0\", full wells on the 9'6\" models, wells and aluminium seat on the 7 and 8 wt. Model codes are the catalog's house format; Winston publishes none.",
+              "variants": [
+                {
+                  "id": "rod-winston-air-2-386-4",
+                  "code": "386-4",
+                  "label": "386-4",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-390-4",
+                  "code": "390-4",
+                  "label": "390-4",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-486-4",
+                  "code": "486-4",
+                  "label": "486-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-490-4",
+                  "code": "490-4",
+                  "label": "490-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-496-4",
+                  "code": "496-4",
+                  "label": "496-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-586-4",
+                  "code": "586-4",
+                  "label": "586-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-590-4",
+                  "code": "590-4",
+                  "label": "590-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-596-4",
+                  "code": "596-4",
+                  "label": "596-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-690-4",
+                  "code": "690-4",
+                  "label": "690-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-696-4",
+                  "code": "696-4",
+                  "label": "696-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-796-4",
+                  "code": "796-4",
+                  "label": "796-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-896-4",
+                  "code": "896-4",
+                  "label": "896-4",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'6\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Air 2 5-Piece",
+              "material": "graphite (nano resin)",
+              "waterType": "freshwater",
+              "series": "travel",
+              "note": "Five-piece travel version of the Air 2, cigar grip, uplocking box elder seat. Winston does not state an action on this page.",
+              "variants": [
+                {
+                  "id": "rod-winston-air-2-5-piece-490-5",
+                  "code": "490-5",
+                  "label": "490-5",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 5
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-5-piece-590-5",
+                  "code": "590-5",
+                  "label": "590-5",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 5
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-5-piece-690-5",
+                  "code": "690-5",
+                  "label": "690-5",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 5
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Air 2 Reach",
+              "action": "fast",
+              "material": "graphite (nano resin)",
+              "waterType": "freshwater",
+              "note": "10' Air 2 for technical nymphing, long drifts and line lifting. Full wells with a 1.5\" fighting butt, aluminium seat.",
+              "variants": [
+                {
+                  "id": "rod-winston-air-2-reach-4100-4",
+                  "code": "4100-4",
+                  "label": "4100-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-reach-5100-4",
+                  "code": "5100-4",
+                  "label": "5100-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-reach-6100-4",
+                  "code": "6100-4",
+                  "label": "6100-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "10'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Air 2 Max",
+              "action": "fast",
+              "material": "graphite (nano resin)",
+              "waterType": "all-water",
+              "series": "big-fish",
+              "note": "The fastest, most powerful tapers in Winston's range, for saltwater, warmwater and large freshwater. Full wells fighting butt, aluminium uplocking seat.",
+              "variants": [
+                {
+                  "id": "rod-winston-air-2-max-590-4",
+                  "code": "590-4",
+                  "label": "590-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-max-686-4",
+                  "code": "686-4",
+                  "label": "686-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-max-690-4",
+                  "code": "690-4",
+                  "label": "690-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-max-786-4",
+                  "code": "786-4",
+                  "label": "786-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-max-790-4",
+                  "code": "790-4",
+                  "label": "790-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-max-886-4",
+                  "code": "886-4",
+                  "label": "886-4",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-max-890-4",
+                  "code": "890-4",
+                  "label": "890-4",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-max-986-4",
+                  "code": "986-4",
+                  "label": "986-4",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-max-990-4",
+                  "code": "990-4",
+                  "label": "990-4",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-max-1086-4",
+                  "code": "1086-4",
+                  "label": "1086-4",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "8'6\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-max-1090-4",
+                  "code": "1090-4",
+                  "label": "1090-4",
+                  "specs": {
+                    "lineWeight": 10,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-max-1190-4",
+                  "code": "1190-4",
+                  "label": "1190-4",
+                  "specs": {
+                    "lineWeight": 11,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-max-1290-4",
+                  "code": "1290-4",
+                  "label": "1290-4",
+                  "specs": {
+                    "lineWeight": 12,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Pure 2",
+              "action": "medium",
+              "material": "graphite (nano resin)",
+              "waterType": "freshwater",
+              "series": "presentation",
+              "note": "Moderate-action dry-fly series, nano-particle double-bonded resin with no boron. Replaces the original Pure. Cigar grip, burled wood seat.",
+              "variants": [
+                {
+                  "id": "rod-winston-pure-2-273-4",
+                  "code": "273-4",
+                  "label": "273-4",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "7'3\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-pure-2-369-4",
+                  "code": "369-4",
+                  "label": "369-4",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "6'9\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-pure-2-379-4",
+                  "code": "379-4",
+                  "label": "379-4",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "7'9\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-pure-2-479-4",
+                  "code": "479-4",
+                  "label": "479-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "7'9\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-pure-2-483-4",
+                  "code": "483-4",
+                  "label": "483-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'3\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-pure-2-490-4",
+                  "code": "490-4",
+                  "label": "490-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-pure-2-579-4",
+                  "code": "579-4",
+                  "label": "579-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "7'9\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-pure-2-583-4",
+                  "code": "583-4",
+                  "label": "583-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "8'3\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-pure-2-590-4",
+                  "code": "590-4",
+                  "label": "590-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                },
+                {
+                  "id": "rod-winston-pure-2-690-4",
+                  "code": "690-4",
+                  "label": "690-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 4
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Air 2 TH",
+              "action": "medium-fast",
+              "material": "graphite (nano resin)",
+              "series": "spey",
+              "note": "Two-handed spey version of the Air 2. Winston publishes no grain windows for it.",
+              "variants": [
+                {
+                  "id": "rod-winston-air-2-th-5123-4",
+                  "code": "5123-4",
+                  "label": "5123-4",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "12'3\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-th-6126-4",
+                  "code": "6126-4",
+                  "label": "6126-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "12'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-th-6133-4",
+                  "code": "6133-4",
+                  "label": "6133-4",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "13'3\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-th-7129-4",
+                  "code": "7129-4",
+                  "label": "7129-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "12'9\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-th-7133-4",
+                  "code": "7133-4",
+                  "label": "7133-4",
+                  "specs": {
+                    "lineWeight": 7,
+                    "length": "13'3\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-th-8126-4",
+                  "code": "8126-4",
+                  "label": "8126-4",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "12'6\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-th-8133-4",
+                  "code": "8133-4",
+                  "label": "8133-4",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "13'3\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-th-8143-4",
+                  "code": "8143-4",
+                  "label": "8143-4",
+                  "specs": {
+                    "lineWeight": 8,
+                    "length": "14'3\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                },
+                {
+                  "id": "rod-winston-air-2-th-9130-4",
+                  "code": "9130-4",
+                  "label": "9130-4",
+                  "specs": {
+                    "lineWeight": 9,
+                    "length": "13'0\"",
+                    "pieces": 4,
+                    "handType": "spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Microspey Air 2",
+              "action": "medium-fast",
+              "material": "graphite (nano resin)",
+              "waterType": "freshwater",
+              "series": "trout-spey",
+              "note": "Two-handed trout spey. Winston's suggested heads: 2 wt 210 gr Skagit / 180 gr Scandi, 3 wt 240 / 210 gr, 4 wt 300 / 275 gr.",
+              "variants": [
+                {
+                  "id": "rod-winston-microspey-air-2-2109-4",
+                  "code": "2109-4",
+                  "label": "2109-4",
+                  "specs": {
+                    "lineWeight": 2,
+                    "length": "10'9\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                },
+                {
+                  "id": "rod-winston-microspey-air-2-3110-4",
+                  "code": "3110-4",
+                  "label": "3110-4",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "11'0\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                },
+                {
+                  "id": "rod-winston-microspey-air-2-4113-4",
+                  "code": "4113-4",
+                  "label": "4113-4",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "11'3\"",
+                    "pieces": 4,
+                    "handType": "trout spey"
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Tom Morgan Favorite",
+              "material": "graphite",
+              "waterType": "freshwater",
+              "note": "Single model: Tom Morgan's spring-creek taper, all graphite with a classic spigot ferrule, cigar grip and wood seat. Winston states no action rating.",
+              "variants": [
+                {
+                  "id": "rod-winston-tom-morgan-favorite-480-2",
+                  "code": "480-2",
+                  "label": "480-2",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'0\"",
+                    "pieces": 2
+                  }
+                }
+              ]
+            },
+            {
+              "model": "Bamboo",
+              "material": "bamboo",
+              "waterType": "freshwater",
+              "note": "Six-strip hexagonal bamboo, each length offered in 2 or 3 pieces with cigar or half wells grip. Winston publishes no action ratings or taper names.",
+              "variants": [
+                {
+                  "id": "rod-winston-bamboo-360-2",
+                  "code": "360-2",
+                  "label": "360-2",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "6'0\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-360-3",
+                  "code": "360-3",
+                  "label": "360-3",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "6'0\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-366-2",
+                  "code": "366-2",
+                  "label": "366-2",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "6'6\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-366-3",
+                  "code": "366-3",
+                  "label": "366-3",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "6'6\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-370-2",
+                  "code": "370-2",
+                  "label": "370-2",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "7'0\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-370-3",
+                  "code": "370-3",
+                  "label": "370-3",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "7'0\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-376-2",
+                  "code": "376-2",
+                  "label": "376-2",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "7'6\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-376-3",
+                  "code": "376-3",
+                  "label": "376-3",
+                  "specs": {
+                    "lineWeight": 3,
+                    "length": "7'6\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-466-2",
+                  "code": "466-2",
+                  "label": "466-2",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "6'6\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-466-3",
+                  "code": "466-3",
+                  "label": "466-3",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "6'6\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-470-2",
+                  "code": "470-2",
+                  "label": "470-2",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "7'0\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-470-3",
+                  "code": "470-3",
+                  "label": "470-3",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "7'0\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-476-2",
+                  "code": "476-2",
+                  "label": "476-2",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "7'6\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-476-3",
+                  "code": "476-3",
+                  "label": "476-3",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "7'6\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-480-2",
+                  "code": "480-2",
+                  "label": "480-2",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'0\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-480-3",
+                  "code": "480-3",
+                  "label": "480-3",
+                  "specs": {
+                    "lineWeight": 4,
+                    "length": "8'0\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-570-2",
+                  "code": "570-2",
+                  "label": "570-2",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "7'0 3/4\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-570-3",
+                  "code": "570-3",
+                  "label": "570-3",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "7'0 3/4\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-580-2",
+                  "code": "580-2",
+                  "label": "580-2",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "8'0\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-580-3",
+                  "code": "580-3",
+                  "label": "580-3",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "8'0\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-586-2",
+                  "code": "586-2",
+                  "label": "586-2",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "8'6\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-586-3",
+                  "code": "586-3",
+                  "label": "586-3",
+                  "specs": {
+                    "lineWeight": 5,
+                    "length": "8'6\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-680-2",
+                  "code": "680-2",
+                  "label": "680-2",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "8'0\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-680-3",
+                  "code": "680-3",
+                  "label": "680-3",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "8'0\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-686-2",
+                  "code": "686-2",
+                  "label": "686-2",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "8'6\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-686-3",
+                  "code": "686-3",
+                  "label": "686-3",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "8'6\"",
+                    "pieces": 3
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-690-2",
+                  "code": "690-2",
+                  "label": "690-2",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 2
+                  }
+                },
+                {
+                  "id": "rod-winston-bamboo-690-3",
+                  "code": "690-3",
+                  "label": "690-3",
+                  "specs": {
+                    "lineWeight": 6,
+                    "length": "9'0\"",
+                    "pieces": 3
                   }
                 }
               ]
